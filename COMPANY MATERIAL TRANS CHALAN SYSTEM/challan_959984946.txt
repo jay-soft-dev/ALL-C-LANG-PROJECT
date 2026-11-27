@@ -1,0 +1,23 @@
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                                 CHALLAN NO : 959984946
+   TO:
+tata 
+
+                                                  
+DEPT NAME     : vf
+
+                                                  
+REMARK        : g
+VEHICLE NO      : gg
+DRIVER NAME     : g
+ITEM CODE       : g
+ITEM NAME       : g
+QTY             : 7
+RATE PER QTY    : 55.00
+GST             : khkh55
+TOTAL VALUE     : 5550.55
+DESCRIPTION   : ok                   challan aprovel sign: jay
+==================================================
+

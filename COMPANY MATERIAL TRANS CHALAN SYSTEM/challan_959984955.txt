@@ -1,0 +1,21 @@
+====================================================================================
+                        COMPANY MATERIAL GATE PASS (RGP)   
+====================================================================================
+                                                             CHALLAN NO : 959984955
+   TO:
+   SPINK SOFT
+
+   DEPT NAME : STORE
+
+   REMARK    : SELLING                        VEHICLE NO   : MH21 4545
+                                              DRIVER NAME  : XZY
+                                              ITEM CODE    : MG1547865
+                                              ITEM NAME    : MOULD
+                                              QTY          : 5
+                                              RATE PER QTY : 1000.00
+                                              GST NO       : KFL4578
+                                              TOTAL VALUE  : 5000.00
+
+   DESCRIPTION : OK                                  challan aprovel sign: JAY PAWAR
+====================================================================================
+

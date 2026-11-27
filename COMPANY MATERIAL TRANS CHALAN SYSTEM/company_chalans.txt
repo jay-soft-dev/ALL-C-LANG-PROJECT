@@ -1,0 +1,351 @@
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 512
+Company Name : mahindra
+Truck Number : 1970310173
+Driver Name  : MH
+Material     : mould
+Quantity     : 5264
+Destination  : 22km
+Status       : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 1970310173
+Company Name : mahendra
+Truck Number : 6422280
+Driver Name  : MH21
+Material     : mould
+Quantity     : 8569
+Destination  : 22km
+Status       : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 1970310174
+Company Name : spink
+Truck Number : 6422280
+Driver Name  : mh12
+Material     : xyz
+Quantity     : 457896
+Destination  : 55km
+Status       : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 1970310175
+Company Name : k
+Truck Number : 6422280
+Driver Name  : g
+Material     : h
+Quantity     : 1970310126
+Destination  : g
+Status    ========================================================================================   : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 1970310176
+Company Name : h
+Truck Number : 6422280
+Driver Name  : h
+Material     : h
+Quantity     : 1970310126
+Destination  : h
+Status    ____________________________________________________________________________   : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Chalan No    : 1970310177
+Company Name : h
+Truck Number : 6422280
+Driver Name  : jay
+Material     : jay
+Quantity     : 1970310126
+Destination                                        : mh2626
+Status    ____________________________________________________________________________   : AUTHORIZED OUTWARD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Challan Num is : 959984928
+truck no     : 842090573
+Driver Name  : ajay
+sender company name is: @
+receiver company name: tata
+Company Name : 6
+Truck Number : 842090573
+Destination_location: bhosari and 55km 
+Material name : mould for injection molding
+Quantity     : 12336
+Rate per unit: 0.000000
+Tax value per unit: 0.000000
+GST,CGST,SGST: 0.000000
+total amount: 0.000000
+Status AUTHORIZED OUTWARD approve
+challan aprovel sing: jay pawar
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Challan Num is : 943010848
+truck no     : 842090573
+Driver Name  : RAM
+receiver company name: JAY PAWAR AND COMPANY IS TATA 
+Company Name : 6
+Truck Number : 842090573
+Destination_location : BHOSARI STA AND 55KM 
+Material name        : MOULD 
+Quantity     : 12336
+Rate per unit: 0.000000
+Tax value per unit: 0.000000
+GST,CGST,SGST: 0.000000
+total amount: 0.000000
+Status AUTHORIZED OUTWARD APPROVE
+challan aprovel sing: JAY PAWAR
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Challan Num is : 943010849
+truck no     : -677511096
+Driver Name  : G
+receiver company name: G
+Company Name :  a
+Truck Number : -677511096
+Destination_location : G
+Material name        : G
+Quantity     : 71
+Rate per unit: 500.002167
+Tax value per unit: 0.000000
+GST,CGST,SGST: 0.000000
+total amount: 0.000000
+Status AUTHORIZED OUTWARD G
+challan aprovel sing: G
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS / CHALAN    
+==================================================
+Challan Num is : 959984928
+truck no     : 842090573
+Driver Name  : RAM KUMAR
+receiver company name: CUSTOMER NAME RAHUL AND COMPANY NAME TATA MOT
+Company Name : 6
+Truck Number : 842090573
+Destination_location : PLACE BHOSARI,MOSHI AND 89KM
+Material name        : BOOKS
+Quantity     : 12341
+Rate per unit: 128.188278
+Tax value per unit: 0.000000
+GST,CGST,SGST: 0.000000
+total amount: 0.000000
+Status AUTHORIZED OUTWARD SEND MATERIAL ON THE DATE 19\07\2026
+challan aprovel sing: JAY PAWAR
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+CHALLAN NO : 959984929
+VEHICLE NO    : 0
+DRIVER NAME : MH21 5588
+ITEM CODE        : 14MH41031255
+ITEM NAME:  BUTTON
+QTY    : 50
+RATE PER QTY: 98.000000
+GST: 0.000000
+TOTAL VALUE: 0.000000
+DESCRIPTION : SN56ASG8956
+Status AUTHORIZED OUTWARD PASS
+challan aprovel sing: HOD
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+CHALLAN NO : 959984930
+VEHICLE NO    : 6411872
+DRIVER NAME : RAMU
+ITEM CODE        : MH125FGH56
+ITEM NAME:  DRESS
+QTY    : 500
+RATE PER QTY: 55.220001
+GST: 55.220001
+TOTAL VALUE: 1100.154053
+DESCRIPTION : ALL DRESSES IS BRAND 
+Status AUTHORIZED OUTWARD PASS
+challan aprovel sing: SELLER
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+CHALLAN NO : 959984931
+   TO            : ESA MANUFA PUNE,BHOSARI PIN 411002
+
+                                                       
+DEPT NAME     :STORE DEPT
+
+                                                       
+REMARK        :SELLING
+VEHICLE NO    : 6411872
+DRIVER NAME   : AKASH
+ITEM CODE     : MA548GH689JYKL
+ITEM NAME     : PHONES
+QTY           : 50
+RATE PER QTY  : 15000.000000
+GST           : 15000.000012
+TOTAL VALUE   : 1500000.000000
+DESCRIPTION   : CHECK ALL ITEM SEND MI FEED BACK FORM
+challan aprovel sing: STORE TEAM
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+CHALLAN NO : 959984932
+   TO            : tata
+
+                                                       
+DEPT NAME     :disp
+
+                                                       
+REMARK        :buy
+VEHICLE NO    : 6411872
+DRIVER NAME   : akshy
+ITEM CODE     : jjinv5468
+ITEM NAME     : phones
+QTY           : 70
+RATE PER QTY  : 4510.000000
+GST           : 4510.000006
+TOTAL VALUE   : 2000.199951
+DESCRIPTION   : ok
+challan aprovel sing: jay
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                                   CHALLAN NO : 1
+   TO  :        
+         TATA PUNE
+
+                                                       
+DEPT NAME     :
+                                                 
+REMARK        :SELED
+VEHICLE NO    : 6411872
+DRIVER NAME   : AKASH
+ITEM CODE     : 4587610
+ITEM NAME     : ICE
+QTY           : 50
+RATE PER QTY  : 0.000000
+GST           : 0
+TOTAL VALUE   : 8000.000000
+DESCRIPTION   : ok               challan aprovel sing: JAY PAWAR
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                 CHALLAN NO : 959984938
+   TO            : h
+
+                                                       
+DEPT NAME     :f
+
+                                                       
+REMARK        :d
+VEHICLE NO    : s
+DRIVER NAME   : t
+ITEM CODE     : bf
+ITEM NAME     : gh
+QTY           : 0
+RATE PER QTY  : 0.000000
+GST           : c
+TOTAL VALUE   : 5555.220215
+DESCRIPTION   : ok
+                               challan aprovel sing: ok
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                 CHALLAN NO : 959984939
+   TO            : g
+
+                                                       
+DEPT NAME     :g
+
+                                                       
+REMARK        :g
+VEHICLE NO    : g
+DRIVER NAME   : g
+ITEM CODE     : g
+ITEM NAME     : g
+QTY           : 55
+RATE PER QTY  : 66.000000
+GST           : ggg
+TOTAL VALUE   : 500.220001
+DESCRIPTION : ok                   challan aprovel sign: ok
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                                      CHALLAN NO : 959984940
+    TO            :h
+
+                                                       
+DEPT NAME     :h
+
+                                                       
+REMARK        :h
+VEHICLE NO    : h
+DRIVER NAME   : hh
+ITEM CODE     : h
+ITEM NAME     : h
+QTY           : 44
+RATE PER QTY  : 555.000000
+GST           : 555hhh
+TOTAL VALUE   : 6565650.000000
+DESCRIPTION : p                    challan aprovel sign: h
+==================================================
+
+==================================================
+           COMPANY MATERIAL GATE PASS (RGP)   
+==================================================
+                                CHALLAN NO : 959984941
+    TO
+ :j
+
+                                                       
+DEPT NAME     :j
+
+                                                       
+REMARK        :j
+VEHICLE NO    : j
+DRIVER NAME   : j
+ITEM CODE     : j
+ITEM NAME     : j
+QTY           : 55
+RATE PER QTY  : 55.000000
+GST           : 55
+TOTAL VALUE   : 5555.000000
+DESCRIPTION : j                    challan aprovel sign: j
+==================================================
+

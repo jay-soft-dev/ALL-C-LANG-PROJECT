@@ -1,0 +1,21 @@
+====================================================================================
+                        COMPANY MATERIAL GATE PASS (RGP)   
+====================================================================================
+                                                             CHALLAN NO : 959984953
+   TO:
+   punr tata
+
+   DEPT NAME : tool room
+
+   REMARK    : sel                            VEHICLE NO   : mh12 4455
+                                              DRIVER NAME  : rahul
+                                              ITEM CODE    : mhdlg4576
+                                              ITEM NAME    : mould
+                                              QTY          : 4
+                                              RATE PER QTY : 1000.00
+                                              GST NO       : fhsjd4579
+                                              TOTAL VALUE  : 40000.00
+
+   DESCRIPTION : ok                                  challan aprovel sign: jay
+====================================================================================
+
